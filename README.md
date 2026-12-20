@@ -29,3 +29,4 @@ SiYuan learning tutorials and resources, themes, widgets, and more, created by e
 * [Zuoqiu-Yingyi/zhenxun-bot-plugin-siyuan: 绪山真寻 bot 插件 - 思源笔记 QQ 收集箱](https://github.com/Zuoqiu-Yingyi/zhenxun-bot-plugin-siyuan)
 * [Zuoqiu-Yingyi/utools-siyuan: utools 插件 - 思源笔记内容搜索](https://github.com/Zuoqiu-Yingyi/utools-siyuan)
 * [Zuoqiu-Yingyi/siyuan-extension: 浏览器插件 - 思源笔记内容搜索](https://github.com/Zuoqiu-Yingyi/siyuan-extension)
+* [PengheLiu/ContextFlow: 笺流 — 开源本地优先 Chrome 阅读工作台，支持零 DOM 侵入高亮批注、8 款本地 Agent 安全隔离追问与单文档持续增量同步思源笔记](https://github.com/PengheLiu/ContextFlow)
